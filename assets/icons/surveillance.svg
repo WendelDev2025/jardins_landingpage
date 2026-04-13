@@ -1,0 +1,39 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Surveillance Icon - Eye/Security -->
+  <g transform="translate(32, 32)">
+    <!-- Eye Shape -->
+    <ellipse cx="0" cy="0" rx="14" ry="8" fill="#DC143C" opacity="0.2"/>
+    
+    <!-- Eye Outline -->
+    <path d="M -14 0 Q 0 -8 14 0 Q 0 8 -14 0" stroke="#DC143C" stroke-width="2" fill="none"/>
+    
+    <!-- Eye Inner -->
+    <ellipse cx="0" cy="0" rx="10" ry="6" fill="#FFFFFF" stroke="#DC143C" stroke-width="1"/>
+    
+    <!-- Pupil -->
+    <circle cx="0" cy="0" r="4" fill="#DC143C"/>
+    
+    <!-- Iris -->
+    <circle cx="0" cy="0" r="2" fill="#FFFFFF" opacity="0.8"/>
+    
+    <!-- Eyelashes -->
+    <line x1="-12" y1="-2" x2="-14" y2="-4" stroke="#DC143C" stroke-width="1"/>
+    <line x1="-6" y1="-6" x2="-6" y2="-8" stroke="#DC143C" stroke-width="1"/>
+    <line x1="0" y1="-8" x2="0" y2="-10" stroke="#DC143C" stroke-width="1"/>
+    <line x1="6" y1="-6" x2="6" y2="-8" stroke="#DC143C" stroke-width="1"/>
+    <line x1="12" y1="-2" x2="14" y2="-4" stroke="#DC143C" stroke-width="1"/>
+    
+    <!-- Security Lines -->
+    <line x1="-16" y1="-4" x2="-12" y2="-1" stroke="#DC143C" stroke-width="1" opacity="0.6"/>
+    <line x1="16" y1="-4" x2="12" y2="-1" stroke="#DC143C" stroke-width="1" opacity="0.6"/>
+    <line x1="-16" y1="4" x2="-12" y2="1" stroke="#DC143C" stroke-width="1" opacity="0.6"/>
+    <line x1="16" y1="4" x2="12" y2="1" stroke="#DC143C" stroke-width="1" opacity="0.6"/>
+    
+    <!-- Radar Waves -->
+    <circle cx="0" cy="0" r="8" stroke="#DC143C" stroke-width="1" fill="none" opacity="0.4"/>
+    <circle cx="0" cy="0" r="12" stroke="#DC143C" stroke-width="1" fill="none" opacity="0.2"/>
+  </g>
+  
+  <!-- Decorative elements -->
+  <circle cx="32" cy="32" r="30" stroke="#DC143C" stroke-width="1" fill="none" opacity="0.1"/>
+</svg>

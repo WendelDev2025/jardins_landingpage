@@ -1,0 +1,36 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Post Icon - Security Light Pole -->
+  <g transform="translate(32, 32)">
+    <!-- Pole Base -->
+    <rect x="-2" y="4" width="4" height="20" fill="#DC143C"/>
+    
+    <!-- Pole -->
+    <rect x="-1" y="-16" width="2" height="20" fill="#DC143C"/>
+    
+    <!-- Light Fixture -->
+    <rect x="-6" y="-18" width="12" height="4" fill="#DC143C" rx="2"/>
+    
+    <!-- Light Source -->
+    <rect x="-4" y="-16" width="8" height="2" fill="#FFFF00" opacity="0.8"/>
+    
+    <!-- Light Beam -->
+    <path d="M -4 -14 L -12 -24 L 12 -24 L 4 -14 Z" fill="#FFFF00" opacity="0.2"/>
+    
+    <!-- Control Box -->
+    <rect x="-3" y="-4" width="6" height="4" fill="#DC143C" rx="1"/>
+    
+    <!-- Base Foundation -->
+    <rect x="-4" y="24" width="8" height="2" fill="#DC143C" rx="1"/>
+    
+    <!-- Ground -->
+    <line x1="-20" y1="26" x2="20" y2="26" stroke="#DC143C" stroke-width="1" opacity="0.5"/>
+    
+    <!-- Warning Stripes -->
+    <rect x="-2" y="8" width="4" height="1" fill="#FFFFFF" opacity="0.8"/>
+    <rect x="-2" y="12" width="4" height="1" fill="#FFFFFF" opacity="0.8"/>
+    <rect x="-2" y="16" width="4" height="1" fill="#FFFFFF" opacity="0.8"/>
+  </g>
+  
+  <!-- Decorative elements -->
+  <circle cx="32" cy="32" r="30" stroke="#DC143C" stroke-width="1" fill="none" opacity="0.1"/>
+</svg>

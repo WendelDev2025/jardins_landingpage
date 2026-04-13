@@ -1,0 +1,37 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Training Icon - Certificate/Training -->
+  <g transform="translate(32, 32)">
+    <!-- Certificate -->
+    <rect x="-12" y="-16" width="24" height="32" rx="2" fill="#DC143C" stroke="#DC143C" stroke-width="1"/>
+    
+    <!-- Certificate Header -->
+    <rect x="-10" y="-14" width="20" height="6" fill="#FFFFFF" opacity="0.9"/>
+    
+    <!-- Certificate Title -->
+    <rect x="-8" y="-12" width="16" height="1" fill="#DC143C"/>
+    <rect x="-6" y="-10" width="12" height="1" fill="#DC143C"/>
+    
+    <!-- Seal/Stamp -->
+    <circle cx="0" cy="0" r="6" fill="#FFFFFF" opacity="0.9"/>
+    <circle cx="0" cy="0" r="4" stroke="#DC143C" stroke-width="1" fill="none"/>
+    
+    <!-- Checkmark -->
+    <path d="M -3 -1 L -1 1 L 3 -3" stroke="#DC143C" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    
+    <!-- Signature Lines -->
+    <line x1="-8" y1="8" x2="-2" y2="8" stroke="#DC143C" stroke-width="0.5" opacity="0.7"/>
+    <line x1="2" y1="8" x2="8" y2="8" stroke="#DC143C" stroke-width="0.5" opacity="0.7"/>
+    
+    <!-- Content Lines -->
+    <line x1="-8" y1="12" x2="8" y2="12" stroke="#FFFFFF" stroke-width="0.5" opacity="0.7"/>
+    <line x1="-8" y1="14" x2="6" y2="14" stroke="#FFFFFF" stroke-width="0.5" opacity="0.7"/>
+    <line x1="-8" y1="16" x2="8" y2="16" stroke="#FFFFFF" stroke-width="0.5" opacity="0.7"/>
+    
+    <!-- Ribbon -->
+    <path d="M -8 -16 L -6 -20 L -4 -16" fill="#DC143C"/>
+    <path d="M 8 -16 L 6 -20 L 4 -16" fill="#DC143C"/>
+  </g>
+  
+  <!-- Decorative elements -->
+  <circle cx="32" cy="32" r="30" stroke="#DC143C" stroke-width="1" fill="none" opacity="0.1"/>
+</svg>

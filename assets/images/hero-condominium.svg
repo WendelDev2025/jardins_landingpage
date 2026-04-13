@@ -1,0 +1,187 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Hero Background - Modern Condominium Security Scene -->
+  
+  <!-- Sky Gradient -->
+  <defs>
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E0F6FF;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="buildingGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F5F5F5;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background Sky -->
+  <rect width="800" height="600" fill="url(#skyGradient)"/>
+  
+  <!-- Sun -->
+  <circle cx="650" cy="100" r="40" fill="#FFD700" opacity="0.8"/>
+  
+  <!-- Clouds -->
+  <ellipse cx="150" cy="80" rx="60" ry="20" fill="#FFFFFF" opacity="0.7"/>
+  <ellipse cx="180" cy="75" rx="40" ry="15" fill="#FFFFFF" opacity="0.7"/>
+  <ellipse cx="120" cy="75" rx="35" ry="12" fill="#FFFFFF" opacity="0.7"/>
+  
+  <ellipse cx="550" cy="120" rx="50" ry="18" fill="#FFFFFF" opacity="0.6"/>
+  <ellipse cx="580" cy="115" rx="35" ry="12" fill="#FFFFFF" opacity="0.6"/>
+  
+  <!-- Modern Condominium Buildings -->
+  <rect x="50" y="200" width="120" height="300" fill="url(#buildingGradient)" stroke="#E0E0E0" stroke-width="1"/>
+  <rect x="200" y="150" width="140" height="350" fill="url(#buildingGradient)" stroke="#E0E0E0" stroke-width="1"/>
+  <rect x="380" y="180" width="130" height="320" fill="url(#buildingGradient)" stroke="#E0E0E0" stroke-width="1"/>
+  <rect x="550" y="220" width="110" height="280" fill="url(#buildingGradient)" stroke="#E0E0E0" stroke-width="1"/>
+  
+  <!-- Building Windows -->
+  <g fill="#DC143C" opacity="0.3">
+    <!-- Building 1 Windows -->
+    <rect x="70" y="230" width="15" height="20"/>
+    <rect x="95" y="230" width="15" height="20"/>
+    <rect x="120" y="230" width="15" height="20"/>
+    <rect x="70" y="260" width="15" height="20"/>
+    <rect x="95" y="260" width="15" height="20"/>
+    <rect x="120" y="260" width="15" height="20"/>
+    
+    <!-- Building 2 Windows -->
+    <rect x="220" y="180" width="15" height="20"/>
+    <rect x="245" y="180" width="15" height="20"/>
+    <rect x="270" y="180" width="15" height="20"/>
+    <rect x="295" y="180" width="15" height="20"/>
+    <rect x="220" y="210" width="15" height="20"/>
+    <rect x="245" y="210" width="15" height="20"/>
+    <rect x="270" y="210" width="15" height="20"/>
+    <rect x="295" y="210" width="15" height="20"/>
+    
+    <!-- Building 3 Windows -->
+    <rect x="400" y="210" width="15" height="20"/>
+    <rect x="425" y="210" width="15" height="20"/>
+    <rect x="450" y="210" width="15" height="20"/>
+    <rect x="475" y="210" width="15" height="20"/>
+    <rect x="400" y="240" width="15" height="20"/>
+    <rect x="425" y="240" width="15" height="20"/>
+    <rect x="450" y="240" width="15" height="20"/>
+    <rect x="475" y="240" width="15" height="20"/>
+    
+    <!-- Building 4 Windows -->
+    <rect x="570" y="250" width="15" height="20"/>
+    <rect x="595" y="250" width="15" height="20"/>
+    <rect x="620" y="250" width="15" height="20"/>
+    <rect x="570" y="280" width="15" height="20"/>
+    <rect x="595" y="280" width="15" height="20"/>
+    <rect x="620" y="280" width="15" height="20"/>
+  </g>
+  
+  <!-- Security Cameras -->
+  <g fill="#DC143C">
+    <!-- Camera 1 -->
+    <circle cx="130" cy="190" r="8" fill="#DC143C"/>
+    <circle cx="130" cy="190" r="5" fill="#FFFFFF"/>
+    <circle cx="130" cy="190" r="3" fill="#DC143C"/>
+    <rect x="125" y="182" width="10" height="6" fill="#DC143C" rx="2"/>
+    
+    <!-- Camera 2 -->
+    <circle cx="320" cy="140" r="8" fill="#DC143C"/>
+    <circle cx="320" cy="140" r="5" fill="#FFFFFF"/>
+    <circle cx="320" cy="140" r="3" fill="#DC143C"/>
+    <rect x="315" y="132" width="10" height="6" fill="#DC143C" rx="2"/>
+    
+    <!-- Camera 3 -->
+    <circle cx="490" cy="170" r="8" fill="#DC143C"/>
+    <circle cx="490" cy="170" r="5" fill="#FFFFFF"/>
+    <circle cx="490" cy="170" r="3" fill="#DC143C"/>
+    <rect x="485" y="162" width="10" height="6" fill="#DC143C" rx="2"/>
+    
+    <!-- Camera 4 -->
+    <circle cx="610" cy="210" r="8" fill="#DC143C"/>
+    <circle cx="610" cy="210" r="5" fill="#FFFFFF"/>
+    <circle cx="610" cy="210" r="3" fill="#DC143C"/>
+    <rect x="605" y="202" width="10" height="6" fill="#DC143C" rx="2"/>
+  </g>
+  
+  <!-- Security Light Poles -->
+  <g stroke="#DC143C" stroke-width="2" fill="none">
+    <!-- Pole 1 -->
+    <line x1="100" y1="500" x2="100" y2="250"/>
+    <circle cx="100" cy="250" r="15" fill="#FFFF00" opacity="0.3"/>
+    <rect x="95" y="245" width="10" height="5" fill="#DC143C" rx="2"/>
+    
+    <!-- Pole 2 -->
+    <line x1="300" y1="500" x2="300" y2="200"/>
+    <circle cx="300" cy="200" r="15" fill="#FFFF00" opacity="0.3"/>
+    <rect x="295" y="195" width="10" height="5" fill="#DC143C" rx="2"/>
+    
+    <!-- Pole 3 -->
+    <line x1="500" y1="500" x2="500" y2="230"/>
+    <circle cx="500" cy="230" r="15" fill="#FFFF00" opacity="0.3"/>
+    <rect x="495" y="225" width="10" height="5" fill="#DC143C" rx="2"/>
+  </g>
+  
+  <!-- Security Patrol Vehicle -->
+  <g transform="translate(400, 450)">
+    <!-- Vehicle Body -->
+    <rect x="-30" y="-10" width="60" height="20" fill="#DC143C" rx="3"/>
+    <rect x="-20" y="-20" width="40" height="10" fill="#DC143C" rx="2"/>
+    
+    <!-- Windows -->
+    <rect x="-15" y="-17" width="12" height="6" fill="#FFFFFF" opacity="0.8"/>
+    <rect x="3" y="-17" width="12" height="6" fill="#FFFFFF" opacity="0.8"/>
+    
+    <!-- Wheels -->
+    <circle cx="-15" cy="10" r="5" fill="#333333"/>
+    <circle cx="15" cy="10" r="5" fill="#333333"/>
+    
+    <!-- Light Bar -->
+    <rect x="-12" y="-25" width="24" height="3" fill="#333333" rx="1"/>
+    <rect x="-8" y="-24" width="4" height="1" fill="#FF0000"/>
+    <rect x="-2" y="-24" width="4" height="1" fill="#0000FF"/>
+    <rect x="4" y="-24" width="4" height="1" fill="#FF0000"/>
+  </g>
+  
+  <!-- Green Areas -->
+  <g fill="#90EE90" opacity="0.6">
+    <ellipse cx="200" cy="480" rx="80" ry="30"/>
+    <ellipse cx="450" cy="490" rx="60" ry="25"/>
+    <ellipse cx="650" cy="470" rx="70" ry="35"/>
+  </g>
+  
+  <!-- Trees -->
+  <g>
+    <!-- Tree 1 -->
+    <rect x="195" y="460" width="8" height="20" fill="#8B4513"/>
+    <circle cx="199" cy="450" r="15" fill="#228B22"/>
+    
+    <!-- Tree 2 -->
+    <rect x="445" y="470" width="8" height="20" fill="#8B4513"/>
+    <circle cx="449" cy="460" r="12" fill="#228B22"/>
+    
+    <!-- Tree 3 -->
+    <rect x="645" y="450" width="8" height="20" fill="#8B4513"/>
+    <circle cx="649" cy="440" r="18" fill="#228B22"/>
+  </g>
+  
+  <!-- Security Signal Waves -->
+  <g stroke="#DC143C" stroke-width="1" fill="none" opacity="0.4">
+    <circle cx="130" cy="190" r="15"/>
+    <circle cx="130" cy="190" r="25"/>
+    <circle cx="130" cy="190" r="35"/>
+    
+    <circle cx="320" cy="140" r="15"/>
+    <circle cx="320" cy="140" r="25"/>
+    
+    <circle cx="490" cy="170" r="15"/>
+    <circle cx="490" cy="170" r="25"/>
+    
+    <circle cx="610" cy="210" r="15"/>
+    <circle cx="610" cy="210" r="25"/>
+  </g>
+  
+  <!-- Ground/Road -->
+  <rect x="0" y="500" width="800" height="100" fill="#D3D3D3"/>
+  <line x1="0" y1="520" x2="800" y2="520" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="20,10"/>
+  
+  <!-- Company Logo Area -->
+  <rect x="350" y="350" width="100" height="30" fill="#FFFFFF" stroke="#DC143C" stroke-width="2" rx="5" opacity="0.9"/>
+  <text x="400" y="370" font-family="Arial, sans-serif" font-size="14" fill="#DC143C" text-anchor="middle" font-weight="bold">JARDINS ÍNTEGRA</text>
+</svg>

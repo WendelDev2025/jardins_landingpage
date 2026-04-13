@@ -1,0 +1,32 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Camera Icon - Security Camera -->
+  <g transform="translate(32, 32)">
+    <!-- Camera Body -->
+    <rect x="-12" y="-8" width="24" height="16" rx="3" fill="#DC143C"/>
+    
+    <!-- Camera Lens -->
+    <circle cx="0" cy="0" r="6" fill="#FFFFFF" stroke="#DC143C" stroke-width="2"/>
+    <circle cx="0" cy="0" r="4" fill="#DC143C"/>
+    <circle cx="0" cy="0" r="2" fill="#FFFFFF"/>
+    
+    <!-- Camera Mount -->
+    <rect x="-2" y="8" width="4" height="8" fill="#DC143C" rx="1"/>
+    
+    <!-- Camera Base -->
+    <rect x="-4" y="16" width="8" height="2" fill="#DC143C" rx="1"/>
+    
+    <!-- Status LED -->
+    <circle cx="8" cy="-4" r="1.5" fill="#00FF00" opacity="0.8"/>
+    
+    <!-- Infrared LEDs -->
+    <circle cx="-8" cy="-4" r="1" fill="#FF0000" opacity="0.6"/>
+    <circle cx="-8" cy="0" r="1" fill="#FF0000" opacity="0.6"/>
+    <circle cx="-8" cy="4" r="1" fill="#FF0000" opacity="0.6"/>
+    
+    <!-- Housing -->
+    <rect x="-14" y="-10" width="28" height="20" rx="5" stroke="#DC143C" stroke-width="1.5" fill="none"/>
+  </g>
+  
+  <!-- Decorative elements -->
+  <circle cx="32" cy="32" r="30" stroke="#DC143C" stroke-width="1" fill="none" opacity="0.1"/>
+</svg>

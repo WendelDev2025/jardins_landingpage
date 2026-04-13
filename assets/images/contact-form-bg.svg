@@ -1,0 +1,100 @@
+<svg width="300" height="200" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Contact Form Background - Security Network -->
+  
+  <!-- Background -->
+  <rect width="300" height="200" fill="#FFFFFF" opacity="0.9"/>
+  
+  <!-- Security Network Pattern -->
+  <g stroke="#DC143C" stroke-width="1" fill="none" opacity="0.1">
+    <!-- Network Nodes -->
+    <circle cx="50" cy="50" r="3" fill="#DC143C"/>
+    <circle cx="150" cy="30" r="3" fill="#DC143C"/>
+    <circle cx="250" cy="60" r="3" fill="#DC143C"/>
+    <circle cx="80" cy="120" r="3" fill="#DC143C"/>
+    <circle cx="200" cy="140" r="3" fill="#DC143C"/>
+    <circle cx="120" cy="170" r="3" fill="#DC143C"/>
+    
+    <!-- Network Connections -->
+    <line x1="50" y1="50" x2="150" y2="30"/>
+    <line x1="150" y1="30" x2="250" y2="60"/>
+    <line x1="50" y1="50" x2="80" y2="120"/>
+    <line x1="80" y1="120" x2="200" y2="140"/>
+    <line x1="200" y1="140" x2="120" y2="170"/>
+    <line x1="250" y1="60" x2="200" y2="140"/>
+  </g>
+  
+  <!-- Security Elements -->
+  <g opacity="0.15">
+    <!-- Shield Icon -->
+    <g transform="translate(75, 100)">
+      <path d="M 0 -15 L 15 -5 L 15 10 C 15 20 0 25 0 25 C 0 25 -15 20 -15 10 L -15 -5 Z" fill="#DC143C"/>
+    </g>
+    
+    <!-- Lock Icon -->
+    <g transform="translate("225, 80)">
+      <rect x="-8" y="0" width="16" height="12" rx="2" fill="#DC143C"/>
+      <circle cx="0" cy="-5" r="5" fill="#DC143C"/>
+      <circle cx="0" cy="-5" r="2" fill="#FFFFFF"/>
+    </g>
+  </g>
+  
+  <!-- Communication Waves -->
+  <g stroke="#DC143C" stroke-width="1" fill="none" opacity="0.1">
+    <circle cx="150" cy="100" r="20"/>
+    <circle cx="150" cy="100" r="30"/>
+    <circle cx="150" cy="100" r="40"/>
+  </g>
+  
+  <!-- Abstract Building Silhouettes -->
+  <g opacity="0.1">
+    <rect x="20" y="140" width="25" height="40" fill="#DC143C"/>
+    <rect x="55" y="130" width="30" height="50" fill="#DC143C"/>
+    <rect x="90" y="135" width="28" height="45" fill="#DC143C"/>
+    <rect x="125" y="125" width="32" height="55" fill="#DC143C"/>
+    <rect x="165" y="140" width="26" height="40" fill="#DC143C"/>
+    <rect x="200" y="130" width="28" height="50" fill="#DC143C"/>
+    <rect x="235" y="135" width="30" height="45" fill="#DC143C"/>
+  </g>
+  
+  <!-- Corner Security Badges -->
+  <g fill="#DC143C" opacity="0.2">
+    <!-- Top Left -->
+    <circle cx="30" cy="30" r="8" fill="#DC143C"/>
+    <path d="M 25 30 L 28 33 L 35 26" stroke="#FFFFFF" stroke-width="2" fill="none"/>
+    
+    <!-- Top Right -->
+    <circle cx="270" cy="30" r="8" fill="#DC143C"/>
+    <path d="M 265 30 L 268 33 L 275 26" stroke="#FFFFFF" stroke-width="2" fill="none"/>
+    
+    <!-- Bottom Left -->
+    <circle cx="30" cy="170" r="8" fill="#DC143C"/>
+    <path d="M 25 170 L 28 173 L 35 166" stroke="#FFFFFF" stroke-width="2" fill="none"/>
+    
+    <!-- Bottom Right -->
+    <circle cx="270" cy="170" r="8" fill="#DC143C"/>
+    <path d="M 265 170 L 268 173 L 275 166" stroke="#FFFFFF" stroke-width="2" fill="none"/>
+  </g>
+  
+  <!-- Subtle Grid Lines -->
+  <g stroke="#DC143C" stroke-width="0.5" opacity="0.05">
+    <line x1="0" y1="50" x2="300" y2="50"/>
+    <line x1="0" y1="100" x2="300" y2="100"/>
+    <line x1="0" y1="150" x2="300" y2="150"/>
+    <line x1="50" y1="0" x2="50" y2="200"/>
+    <line x1="100" y1="0" x2="100" y2="200"/>
+    <line x1="150" y1="0" x2="150" y2="200"/>
+    <line x1="200" y1="0" x2="200" y2="200"/>
+    <line x1="250" y1="0" x2="250" y2="200"/>
+  </g>
+  
+  <!-- Central Security Symbol -->
+  <g transform="translate(150, 100)">
+    <circle cx="0" cy="0" r="25" fill="#DC143C" opacity="0.1"/>
+    <circle cx="0" cy="0" r="20" stroke="#DC143C" stroke-width="1" fill="none" opacity="0.2"/>
+    
+    <!-- Eye Symbol -->
+    <ellipse cx="0" cy="0" rx="12" ry="6" stroke="#DC143C" stroke-width="1" fill="none" opacity="0.3"/>
+    <circle cx="0" cy="0" r="3" fill="#DC143C" opacity="0.4"/>
+    <circle cx="0" cy="0" r="1" fill="#FFFFFF"/>
+  </g>
+</svg>
